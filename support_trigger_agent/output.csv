@@ -1,0 +1,31 @@
+status,product_area,response,justification,request_type,confidence
+replied,Claude,[AUTO-TRIAGE] account_access issue for Claude. Please check help center or escalate if unresolved.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",account_access,0.6
+escalated,HackerRank,This issue requires further investigation. Please contact official support.,"Escalated due to High risk detected, which requires human intervention.",fraud,1.0
+replied,Visa,Please verify payment details and contact billing support for refund processing.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",billing,0.7
+replied,HackerRank,"Please check your internet connection and browser compatibility. If the issue persists, contact support.","Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+replied,HackerRank,Please verify payment details and contact billing support for refund processing.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+escalated,HackerRank,This issue requires further investigation. Please contact official support.,"Escalated due to High risk detected, which requires human intervention.",fraud,1.0
+replied,HackerRank,Please ensure your profile is complete and you meet eligibility criteria. The apply button appears only for eligible challenges.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+replied,HackerRank,"Try refreshing the page, clearing cache, or checking your internet connection.","Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+replied,HackerRank,"Try refreshing the page, clearing cache, or checking your internet connection.","Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+escalated,HackerRank,This issue requires further investigation. Please contact official support.,"Escalated due to High risk detected, which requires human intervention.",fraud,1.0
+replied,HackerRank,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,Unknown,"Try refreshing the page, clearing cache, or checking your internet connection.","Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+replied,HackerRank,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,HackerRank,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,Claude,[AUTO-TRIAGE] feature_request issue for Claude. Please check help center or escalate if unresolved.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",feature_request,0.5
+escalated,Visa,This issue requires further investigation. Please contact official support.,"Escalated due to High risk detected, which requires human intervention.",fraud,1.0
+replied,HackerRank,Try refreshing the page or using incognito mode. Resume builder issues are often browser-related.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+replied,HackerRank,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,Visa,[AUTO-TRIAGE] billing issue for Visa. Please check help center or escalate if unresolved.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",billing,0.7
+replied,Claude,"Try refreshing the page, clearing cache, or checking your internet connection.","Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+replied,Claude,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,Visa,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,Claude,[AUTO-TRIAGE] feature_request issue for Claude. Please check help center or escalate if unresolved.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",feature_request,0.5
+replied,Unknown,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+escalated,Visa,This issue requires further investigation. Please contact official support.,"Escalated due to High risk detected, which requires human intervention.",fraud,1.0
+replied,Claude,"Try refreshing the page, clearing cache, or checking your internet connection.","Replied because the issue is common, low-risk, and can be handled using known support guidance.",bug,0.7
+escalated,HackerRank,This issue requires further investigation. Please contact official support.,"Escalated due to High risk detected, which requires human intervention.",fraud,1.0
+replied,Claude,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,Visa,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.5
+replied,Unknown,This request is outside the scope of support services.,"Replied because the issue is common, low-risk, and can be handled using known support guidance.",general,0.6
